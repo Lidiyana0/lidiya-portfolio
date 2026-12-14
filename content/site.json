@@ -31,7 +31,7 @@
     {
       "title": "A short Documentary video by using stock footage videos",
       "cat": "Documentary",
-      "embed": "<div style=\"position:relative;padding-top:56.25%;\"><iframe src=\"https://player.mediadelivery.net/embed/841693/3f8a7896-bbb3-4436-af2d-52fe43212260?autoplay=true&loop=false&muted=true&preload=true&responsive=true\" loading=\"lazy\" style=\"border:0;position:absolute;top:0;height:100%;width:100%;\" allow=\"accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;\" allowfullscreen=\"true\"></iframe></div>"
+      "embed": "3f8a7896-bbb3-4436-af2d-52fe43212260"
     }
   ]
 }
