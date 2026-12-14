@@ -1,8 +1,32 @@
-{"settings":{"firstName":"Lidiya","lastName":"Lbemulu","role":"Videographer · Video Editor · AI Filmmaker","tagline":"I craft engaging, easy-to-follow stories for TikTok, YouTube and Instagram — from short documentaries to brand promos and AI films.","about":"I'm a videographer and video editor with a background in architectural engineering — which shaped how I think about composition, structure and rhythm.\nI focus on polished short-form content with clean captions and on-screen text, and I'm available for freelance projects.","location":"Available for freelance work · Addis Ababa, Ethiopia","phone":"+251000000000","email":"hello@example.com"},
-"videos":[
- {"title":"Folded by His Hand","cat":"AI Film","thumb":"","embed":""},
- {"title":"Short Documentary","cat":"Documentary","thumb":"","embed":""},
- {"title":"Wiper Blade Brand Promo","cat":"Promo","thumb":"","embed":""},
- {"title":"Car Features to Disable","cat":"Promo","thumb":"","embed":""},
- {"title":"Faceless Social Shorts","cat":"Social","thumb":"","embed":""},
- {"title":"Funny Meme Edit","cat":"Social","thumb":"","embed":""}]}
+{
+  "settings": {
+    "firstName": "Lidiya",
+    "lastName": "Lbemulu",
+    "role": "Videographer · Video Editor · AI Filmmaker",
+    "tagline": "I craft engaging, easy-to-follow stories for TikTok, YouTube and Instagram  from short documentaries to brand promos and AI films.",
+    "about": "I'm a videographer and video editor with a background in architectural engineering which shaped how I think about composition, structure and rhythm.\nI focus on polished short-form content with clean captions and on-screen text, and I'm available for freelance projects.",
+    "location": "Available for freelance work · Addis Ababa, Ethiopia",
+    "phone": "+251967879483",
+    "email": "lidiyalbemulu@gmail.com"
+  },
+  "videos": [
+    {
+      "title": "Folded by His Hand",
+      "cat": "AI Film",
+      "thumb": "",
+      "embed": "2bb930d6-edd3-469f-b17d-4f253e366c3a"
+    },
+    {
+      "title": "Wiper Blade Brand Promo",
+      "cat": "Promo",
+      "thumb": "",
+      "embed": "1e745417-01c2-4a4c-ab58-c8a22c664717"
+    },
+    {
+      "title": "\"Car Features to Disable\" a faceless short sample video from a long video make with stock videos and graphical subtitles.",
+      "cat": "Promo",
+      "thumb": "",
+      "embed": "2e2fd1b2-e6d4-49eb-a1f8-46556e06a986"
+    }
+  ]
+}
