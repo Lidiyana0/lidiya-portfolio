@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lidiya Lbemulu — Videographer & Video Editor</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--card:#13213a;--line:#22385e;--text:#fff;--muted:#a9bbd8;
+--pink:#38bdf8;--orange:#22d3ee;--yellow:#7dd3fc;--teal:#2dd4bf;--blue:#3b82f6;--purple:#6366f1;
+--grad:linear-gradient(120deg,var(--pink),var(--orange),var(--yellow));--grad2:linear-gradient(120deg,var(--teal),var(--blue),var(--purple))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Poppins,system-ui,sans-serif;line-height:1.6;-webkit-user-select:none;user-select:none;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gt2{background:var(--grad2);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(11,18,32,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:24px}
+.links{display:flex;gap:26px;font-size:14px;color:var(--muted)}.links a:hover{color:var(--yellow)}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:70px;position:relative;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:float 14s ease-in-out infinite}
+.b1{width:420px;height:420px;background:var(--pink);top:8%;right:8%}
+.b2{width:360px;height:360px;background:var(--blue);bottom:5%;right:30%;animation-delay:-5s}
+.b3{width:300px;height:300px;background:var(--orange);top:40%;left:-80px;animation-delay:-9s}
+@keyframes float{50%{transform:translate(40px,-40px) scale(1.1)}}
+.hero .wrap{position:relative;z-index:2}
+.tag{display:inline-block;padding:6px 14px;border-radius:30px;background:rgba(255,255,255,.08);border:1px solid var(--line);font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--teal)}
+h1{font-size:clamp(46px,8vw,96px);line-height:1;margin:22px 0;font-weight:800}
+.hero p{max-width:560px;color:var(--muted);font-size:18px}
+.btns{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.btn{padding:14px 28px;border-radius:40px;font-weight:600;font-size:14px;border:2px solid var(--line);transition:.25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--grad);color:#0b1220;border:0;box-shadow:0 10px 30px rgba(56,189,248,.35)}
+section{padding:110px 0}
+h2{font-size:clamp(32px,4.5vw,52px);margin:14px 0 40px;font-weight:800;line-height:1.15}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.about p{color:var(--muted);margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.stat{border-radius:16px;padding:22px;color:#0b1220;font-weight:500}
+.stat b{font-size:34px;display:block;font-weight:800}
+.stat:nth-child(1){background:var(--pink)}.stat:nth-child(2){background:var(--yellow)}.stat:nth-child(3){background:var(--teal)}
+.alt{background:linear-gradient(180deg,#0d1628,#111d36)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filters button{background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);padding:9px 20px;border-radius:30px;cursor:pointer;font:inherit;font-size:13px;font-weight:500}
+.filters button.on{background:var(--grad);color:#0b1220;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:26px}
+.card{background:var(--card);border-radius:20px;overflow:hidden;cursor:pointer;transition:.3s;position:relative}
+.card::before{content:'';position:absolute;inset:0;border-radius:20px;padding:2px;background:var(--grad2);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.3s}
+.card:hover{transform:translateY(-6px)}.card:hover::before{opacity:1}
+.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#1e3a8a,#0e7490) center/cover;position:relative}
+.thumb::after{content:'▶';position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:var(--grad);color:#0b1220;display:grid;place-items:center;font-size:20px;padding-left:4px;box-shadow:0 8px 25px rgba(0,0,0,.4)}
+.card .info{padding:18px 22px}.card h3{font-size:17px;font-weight:600}
+.pill{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:600;padding:3px 10px;border-radius:20px;color:#0b1220;display:inline-block;margin-bottom:6px}
+.empty{color:var(--muted);text-align:center;padding:40px}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.skill{background:var(--card);border-radius:18px;padding:26px;border-top:4px solid}
+.skill .ic{font-size:30px;margin-bottom:10px}.skill p{color:var(--muted);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tools span{padding:9px 18px;border-radius:30px;font-size:13px;font-weight:600;color:#0b1220}
+.edu{background:var(--card);border-radius:18px;padding:30px;margin-bottom:16px;border-left:5px solid var(--purple)}
+.edu h4{font-size:19px}.edu p{color:var(--muted)}
+.contact{text-align:center;background:radial-gradient(ellipse at center,rgba(99,102,241,.25),transparent 70%)}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 30px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:13px}
+.modal{position:fixed;inset:0;background:rgba(6,10,20,.95);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.player{width:min(1200px,100%);aspect-ratio:16/9;position:relative;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px var(--purple),0 30px 80px rgba(99,102,241,.4)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.wm{position:absolute;pointer-events:none;color:rgba(255,255,255,.2);font-size:14px;font-weight:700;letter-spacing:.1em;transition:all 6s linear;z-index:5}
+.close{position:absolute;top:20px;right:28px;font-size:36px;cursor:pointer;color:#fff;background:none;border:0}
+@media(max-width:800px){.about{grid-template-columns:1fr}.links{display:none}}
+@media print{body{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a href="#" class="logo gt" id="logo">Lidiya.</a>
+  <div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<section class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="wrap">
+  <span class="tag" id="s-role">Videographer · Video Editor · AI Filmmaker</span>
+  <h1><span id="s-first">Lidiya</span><br><span class="gt" id="s-last">Lbemulu</span></h1>
+  <p id="s-tagline">I craft engaging, easy-to-follow stories for TikTok, YouTube and Instagram — from short documentaries to brand promos and AI films.</p>
+  <div class="btns"><a href="#work" class="btn primary">View my work</a><a href="#contact" class="btn">Hire me</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div><span class="tag">About</span><h2>Detail-oriented <span class="gt">storyteller</span> from Addis Ababa</h2></div>
+  <div>
+    <div id="s-about"><p>I'm a videographer and video editor with a background in architectural engineering — which shaped how I think about composition, structure and rhythm.</p><p>I focus on polished short-form content with clean captions and on-screen text, and I'm available for freelance projects.</p></div>
+    <div class="stats"><div class="stat"><b>6+</b>Skills</div><div class="stat"><b>4</b>Pro tools</div><div class="stat"><b>3</b>Platforms</div></div>
+  </div>
+</div></section>
+
+<section id="work" class="alt"><div class="wrap">
+  <span class="tag">Portfolio</span><h2>Selected <span class="gt2">work</span></h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"><div class="empty">Loading videos…</div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <span class="tag">Skills</span><h2>What I <span class="gt">do</span></h2>
+  <div class="skills" id="skills-list"></div>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<section id="education" class="alt"><div class="wrap">
+  <span class="tag">Academic background</span><h2><span class="gt2">Education</span></h2>
+  <div class="edu"><h4>BSc, Architectural Engineering</h4><p>Hawassa Institute of Technology</p></div>
+  <div class="edu" style="border-color:var(--orange)"><h4>Certificate in Videography & Photography</h4></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <span class="tag">Contact</span><h2>Let's make something <span class="gt">together</span></h2>
+  <p id="s-location">Available for freelance work · Addis Ababa, Ethiopia</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn primary" id="s-phone" href="tel:+251000000000">Call me</a>
+    <a class="btn" id="s-email" href="mailto:hello@example.com">Email me</a>
+  </div>
+</div></section>
+
+<footer>© <span id="yr"></span> Lidiya Lbemulu. All videos are protected — no downloading or reuse.</footer>
+<div class="modal" id="modal"><button class="close" id="close">×</button><div class="player" id="player"></div></div>
+
+<script>
+/* Content is edited at yoursite.com/admin and saved in content/site.json */
+const DATA_URL = "/content/site.json";
+
+const COLORS=['#38bdf8','#2dd4bf','#7dd3fc','#22d3ee','#3b82f6','#818cf8'];
+const SKILLS=[['🎥','Videography','Shooting with an eye for light and composition.'],['✂️','Video Editing','Pacing, captions and on-screen text that hold attention.'],['✨','Motion Graphics','Titles and animated elements in After Effects.'],['🎨','Graphic Design','Thumbnails, branding and visual assets.'],['🎙️','Voice-over & Sound','Narration, mixing and sound engineering.'],['🤖','AI Filmmaking','Generative visuals for cinematic stories.']];
+document.getElementById('skills-list').innerHTML=SKILLS.map((s,i)=>`<div class="skill" style="border-color:${COLORS[i]}"><div class="ic">${s[0]}</div><h4>${s[1]}</h4><p>${s[2]}</p></div>`).join('');
+document.getElementById('tools').innerHTML=['Adobe Premiere Pro','DaVinci Resolve','After Effects','CapCut'].map((t,i)=>`<span style="background:${COLORS[i]}">${t}</span>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let VIDEOS=[];
+const grid=document.getElementById('grid'),filters=document.getElementById('filters');
+
+fetch(DATA_URL+'?t='+Date.now()).then(r=>r.json()).then(d=>{
+  const s=d.settings||{};
+  const set=(id,v)=>{if(v)document.getElementById(id).textContent=v};
+  set('s-first',s.firstName);set('s-last',s.lastName);set('s-role',s.role);set('s-tagline',s.tagline);set('s-location',s.location);
+  if(s.firstName)document.getElementById('logo').textContent=s.firstName+'.';
+  if(s.about)document.getElementById('s-about').innerHTML=s.about.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join('');
+  if(s.phone)document.getElementById('s-phone').href='tel:'+s.phone.replace(/\s/g,'');
+  if(s.email)document.getElementById('s-email').href='mailto:'+s.email;
+  VIDEOS=d.videos||[];build();
+}).catch(()=>{grid.innerHTML='<div class="empty">Videos coming soon ✨</div>';});
+
+function build(){
+  const cats=['All',...new Set(VIDEOS.map(v=>v.cat).filter(Boolean))];
+  filters.innerHTML=cats.map((c,i)=>`<button class="${i?'':'on'}">${esc(c)}</button>`).join('');
+  render('All');
+}
+function render(cat){
+  const cats=[...new Set(VIDEOS.map(v=>v.cat))];
+  const list=VIDEOS.map((v,i)=>({v,i})).filter(o=>cat==='All'||o.v.cat===cat);
+  grid.innerHTML=list.length?list.map(({v,i})=>`<div class="card" data-i="${i}"><div class="thumb" style="${v.thumb?`background-image:url('${esc(v.thumb)}')`:''}"></div><div class="info"><span class="pill" style="background:${COLORS[cats.indexOf(v.cat)%6]}">${esc(v.cat)}</span><h3>${esc(v.title)}</h3></div></div>`).join(''):'<div class="empty">No videos yet.</div>';
+}
+filters.onclick=e=>{if(e.target.tagName!=='BUTTON')return;[...filters.children].forEach(b=>b.classList.remove('on'));e.target.classList.add('on');render(e.target.textContent);};
+
+const modal=document.getElementById('modal'),player=document.getElementById('player');let wmTimer;
+grid.onclick=e=>{const c=e.target.closest('.card');if(!c)return;const v=VIDEOS[c.dataset.i];
+ player.innerHTML=`<iframe src="${esc(v.embed)}?autoplay=true&responsive=true" allow="autoplay;encrypted-media;fullscreen;picture-in-picture" allowfullscreen referrerpolicy="origin"></iframe><div class="wm" id="wm">© LIDIYA LBEMULU</div>`;
+ modal.classList.add('open');moveWM();wmTimer=setInterval(moveWM,6000);};
+function moveWM(){const w=document.getElementById('wm');if(w){w.style.left=Math.random()*70+5+'%';w.style.top=Math.random()*80+5+'%';}}
+function closeM(){modal.classList.remove('open');player.innerHTML='';clearInterval(wmTimer);}
+document.getElementById('close').onclick=closeM;modal.onclick=e=>{if(e.target===modal)closeM();};
+
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(k==='escape')closeM();
+ if(e.key==='F12'||((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(k))||(e.ctrlKey&&e.shiftKey&&['i','j','c'].includes(k)))e.preventDefault();});
+</script>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>if(window.netlifyIdentity){netlifyIdentity.on("init",u=>{if(!u)netlifyIdentity.on("login",()=>location.href="/admin/")})}</script>
+</body>
+</html>
