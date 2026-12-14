@@ -1,37 +1,38 @@
 {
-  "settings": {
-    "firstName": "Lidiya",
-    "lastName": "Lbemulu",
-    "role": "Videographer · Video Editor · AI Filmmaker",
-    "tagline": "I craft engaging, easy-to-follow stories for TikTok, YouTube and Instagram  from short documentaries to brand promos and AI films.",
-    "about": "I'm a videographer and video editor with a background in architectural engineering which shaped how I think about composition, structure and rhythm.\nI focus on polished short-form content with clean captions and on-screen text, and I'm available for freelance projects.",
-    "location": "Available for freelance work · Addis Ababa, Ethiopia",
-    "phone": "+251967879483",
-    "email": "lidiyalbemulu@gmail.com"
+ "settings": {
+  "firstName": "Lidiya",
+  "lastName": "Lbemulu",
+  "role": "Videographer · Video Editor · AI Filmmaker",
+  "tagline": "I craft engaging, easy-to-follow stories for TikTok, YouTube and Instagram — from short documentaries to brand promos and AI films.",
+  "about": "I'm a videographer and video editor with a background in architectural engineering — which shaped how I think about composition, structure and rhythm.\nI focus on polished short-form content with clean captions and on-screen text, and I'm available for freelance projects.",
+  "location": "Available for freelance work · Addis Ababa, Ethiopia",
+  "phone": "+251000000000",
+  "email": "hello@example.com"
+ },
+ "videos": [
+  {
+   "title": "Folded by His Hand",
+   "cat": "AI Film",
+   "thumb": "",
+   "embed": "https://iframe.mediadelivery.net/embed/841693/2bb930d6-edd3-469f-b17d-4f253e366c3a"
   },
-  "videos": [
-    {
-      "title": "Folded by His Hand",
-      "cat": "AI Film",
-      "thumb": "",
-      "embed": "<div style=\"position:relative;padding-top:56.25%;\"><iframe src=\"https://player.mediadelivery.net/embed/841693/2bb930d6-edd3-469f-b17d-4f253e366c3a?autoplay=true&loop=false&muted=true&preload=true&responsive=true\" loading=\"lazy\" style=\"border:0;position:absolute;top:0;height:100%;width:100%;\" allow=\"accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;\" allowfullscreen=\"true\"></iframe></div>"
-    },
-    {
-      "title": "Wiper Blade Brand Promo",
-      "cat": "Promo",
-      "thumb": "",
-      "embed": "1e745417-01c2-4a4c-ab58-c8a22c664717"
-    },
-    {
-      "title": "\"Car Features to Disable\" a faceless short sample video from a long video make with stock videos and graphical subtitles.",
-      "cat": "Promo",
-      "thumb": "",
-      "embed": "<div style=\"position:relative;padding-top:56.25%;\"><iframe src=\"https://player.mediadelivery.net/embed/841693/2e2fd1b2-e6d4-49eb-a1f8-46556e06a986?autoplay=true&loop=false&muted=true&preload=true&responsive=true\" loading=\"lazy\" style=\"border:0;position:absolute;top:0;height:100%;width:100%;\" allow=\"accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;\" allowfullscreen=\"true\"></iframe></div>"
-    },
-    {
-      "title": "A short Documentary video by using stock footage videos",
-      "cat": "Documentary",
-      "embed": "3f8a7896-bbb3-4436-af2d-52fe43212260"
-    }
-  ]
+  {
+   "title": "Short Documentary",
+   "cat": "Documentary",
+   "thumb": "",
+   "embed": "https://iframe.mediadelivery.net/embed/841693/3f8a7896-bbb3-4436-af2d-52fe43212260"
+  },
+  {
+   "title": "Mechanic Exposes 5 Wiper Blade Brands",
+   "cat": "Promo",
+   "thumb": "",
+   "embed": "https://iframe.mediadelivery.net/embed/841693/1e745417-01c2-4a4c-ab58-c8a22c664717"
+  },
+  {
+   "title": "Car Features to Disable",
+   "cat": "Promo",
+   "thumb": "",
+   "embed": "https://iframe.mediadelivery.net/embed/841693/2e2fd1b2-e6d4-49eb-a1f8-46556e06a986"
+  }
+ ]
 }
