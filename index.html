@@ -165,7 +165,8 @@ filters.onclick=e=>{if(e.target.tagName!=='BUTTON')return;[...filters.children].
 
 const modal=document.getElementById('modal'),player=document.getElementById('player');let wmTimer;
 grid.onclick=e=>{const c=e.target.closest('.card');if(!c)return;const v=VIDEOS[c.dataset.i];
- player.innerHTML=`<iframe src="${esc(v.embed)}?autoplay=true&responsive=true" allow="autoplay;encrypted-media;fullscreen;picture-in-picture" allowfullscreen referrerpolicy="origin"></iframe><div class="wm" id="wm">© LIDIYA LBEMULU</div>`;
+ const g=(String(v.embed).match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i)||[])[0];const lib=(String(v.embed).match(/embed\/(\d+)\//)||[,'841693'])[1];
+ player.innerHTML=`<iframe src="https://iframe.mediadelivery.net/embed/${lib}/${g}?autoplay=true&responsive=true" allow="autoplay;encrypted-media;fullscreen;picture-in-picture" allowfullscreen referrerpolicy="origin"></iframe><div class="wm" id="wm">© LIDIYA LBEMULU</div>`;
  modal.classList.add('open');moveWM();wmTimer=setInterval(moveWM,6000);};
 function moveWM(){const w=document.getElementById('wm');if(w){w.style.left=Math.random()*70+5+'%';w.style.top=Math.random()*80+5+'%';}}
 function closeM(){modal.classList.remove('open');player.innerHTML='';clearInterval(wmTimer);}
