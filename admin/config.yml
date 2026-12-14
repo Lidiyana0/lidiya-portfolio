@@ -1,0 +1,35 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: images
+public_folder: /images
+collections:
+  - name: site
+    label: My Website
+    files:
+      - name: site
+        label: Videos & Info
+        file: content/site.json
+        format: json
+        fields:
+          - label: My Info
+            name: settings
+            widget: object
+            fields:
+              - {label: First name, name: firstName, widget: string}
+              - {label: Last name, name: lastName, widget: string}
+              - {label: Role, name: role, widget: string}
+              - {label: Tagline, name: tagline, widget: text}
+              - {label: About, name: about, widget: text}
+              - {label: Location line, name: location, widget: string}
+              - {label: Phone, name: phone, widget: string}
+              - {label: Email, name: email, widget: string}
+          - label: Videos
+            name: videos
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Category, name: cat, widget: select, options: ["AI Film","Documentary","Promo","Social","Music Video","Other"]}
+              - {label: Thumbnail image, name: thumb, widget: image, required: false}
+              - {label: "Video embed link (from Bunny Stream)", name: embed, widget: string, hint: "https://iframe.mediadelivery.net/embed/LIBRARY_ID/VIDEO_ID"}
