@@ -1,44 +1,44 @@
 {
- "settings": {
-  "firstName": "Lidiya",
-  "lastName": "Lbemulu",
-  "role": "Videographer · Video Editor · AI Filmmaker",
-  "tagline": "I help brands and creators tell stories that connect. Whether it's a short documentary, a promo, or an AI-generated film, I make content that's easy to follow and built for TikTok, YouTube, and Instagram.",
-  "about": "I'm a videographer and video editor with a background in architectural engineering which shaped how I think about composition, structure and rhythm.\nI focus on polished short-form and long form content with clean captions and on-screen text, motion graphics and I'm available for freelance projects.",
-  "location": "Available for freelance work · Addis Ababa, Ethiopia",
-  "phone": "+251967879483",
-  "email": "lidiyalbemulu@gmail.com"
- },
- "videos": [
-  {
-   "title": "Portfolio Reel",
-   "cat": "Social",
-   "thumb": "",
-   "embed": "https://iframe.mediadelivery.net/embed/841693/991b79fb-b448-4826-a07f-47b99773d7e4"
+  "settings": {
+    "firstName": "Lidiya",
+    "lastName": "Lbemulu",
+    "role": "Videographer · Video Editor · AI Filmmaker",
+    "tagline": "Your story, told fast, told well, and made to travel across TikTok, YouTube, and Instagram. Whether it's a short documentary, a promo, or an AI-generated film, I make content that's easy to follow and built for all social medias.",
+    "about": "I'm a videographer and video editor with a background in architectural engineering which shaped how I think about composition, structure and rhythm.\nI help brands and creators tell stories that connect. I focus on polished short-form and long form content with clean captions and on-screen text, motion graphics and I'm available for freelance projects.",
+    "location": "Available for freelance work · Addis Ababa, Ethiopia",
+    "phone": "+251967879483",
+    "email": "lidiyalbemulu@gmail.com"
   },
-  {
-   "title": "Folded by His Hand_ a spiritual short video about GOD and his creation in 6 days.",
-   "cat": "AI Film",
-   "thumb": "",
-   "embed": "https://iframe.mediadelivery.net/embed/841693/2bb930d6-edd3-469f-b17d-4f253e366c3a"
-  },
-  {
-   "title": "Wiper Blade Brand Promo",
-   "cat": "Promo",
-   "thumb": "",
-   "embed": "https://iframe.mediadelivery.net/embed/841693/1e745417-01c2-4a4c-ab58-c8a22c664717"
-  },
-  {
-   "title": "\"Car Features to Disable\" a faceless short sample video from a long video make with stock videos and graphical subtitles.",
-   "cat": "Promo",
-   "thumb": "",
-   "embed": "https://iframe.mediadelivery.net/embed/841693/2e2fd1b2-e6d4-49eb-a1f8-46556e06a986"
-  },
-  {
-   "title": "A short Documentary video by using stock footage videos",
-   "cat": "Documentary",
-   "thumb": "",
-   "embed": "https://iframe.mediadelivery.net/embed/841693/3f8a7896-bbb3-4436-af2d-52fe43212260"
-  }
- ]
+  "videos": [
+    {
+      "title": "Portfolio Reel",
+      "cat": "Social",
+      "thumb": "",
+      "embed": "https://iframe.mediadelivery.net/embed/841693/991b79fb-b448-4826-a07f-47b99773d7e4"
+    },
+    {
+      "title": "Folded by His Hand_ a spiritual short video about GOD and his creation in 6 days.",
+      "cat": "AI Film",
+      "thumb": "",
+      "embed": "https://iframe.mediadelivery.net/embed/841693/2bb930d6-edd3-469f-b17d-4f253e366c3a"
+    },
+    {
+      "title": "Wiper Blade Brand Promo",
+      "cat": "Promo",
+      "thumb": "",
+      "embed": "https://iframe.mediadelivery.net/embed/841693/1e745417-01c2-4a4c-ab58-c8a22c664717"
+    },
+    {
+      "title": "\"Car Features to Disable\" a faceless short sample video from a long video make with stock videos and graphical subtitles.",
+      "cat": "Promo",
+      "thumb": "",
+      "embed": "https://iframe.mediadelivery.net/embed/841693/2e2fd1b2-e6d4-49eb-a1f8-46556e06a986"
+    },
+    {
+      "title": "A short Documentary video by using stock footage videos",
+      "cat": "Documentary",
+      "thumb": "",
+      "embed": "https://iframe.mediadelivery.net/embed/841693/3f8a7896-bbb3-4436-af2d-52fe43212260"
+    }
+  ]
 }
